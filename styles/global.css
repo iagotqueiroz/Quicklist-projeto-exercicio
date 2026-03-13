@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+:root {
+    /* Estilos de fontes */
+    --font-family: "Inter", sans-serif;
+
+    --title: bold 1.5rem/2rem var(--font-family);
+    --label: 600 1rem/1.25rem var(--font-family);
+    --paragraph: 500 1rem/1.25rem var(--font-family);
+    --link: 500 .875rem/1rem var(--font-family);
+
+    /* Estilo de cores */
+    /* Background */
+    --background-primary: #F4F5FB;
+    --background-secondary: #FFFFFF;
+
+    /* Color */
+    --color-brand: #CA3884;
+    --color-brand-hover: #A52C6B;
+    --color-danger: #C93847;
+
+    /* Content */
+    --content-primary: #080B12;
+    --content-secondary: #374151;
+    --content-tertiary: #9CA3AF;
+    --always-white: #FFFFFF;
+
+    /* Border */
+    --border-primary: #D1D5DB;
+    --border-hover: #B9C2D0;
+}
+
+body {
+    background-color: var(--background-primary);
+}
+
+main {
+    width: 390px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+
+
+/* Estilos de botão */
+.btn {
+    font: 500 1rem/20px var(--font-family);
+
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    border: none;
+    background-color: var(--color-brand);
+    color: var(--always-white);
+}
+
+.btn:hover {
+    background-color: var(--color-brand-hover);
+    cursor: pointer;
+}
+
+
+/* Utilitys */
+.flex {
+    display: flex;
+}
+
+@media (min-width: 768px) {
+    main {
+        width: 627px;
+        margin: 0 auto;
+        padding: 2rem;
+    }
+}

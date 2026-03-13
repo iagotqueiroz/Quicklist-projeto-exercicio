@@ -1,0 +1,9 @@
+header {
+    justify-content: center;
+    margin-bottom: 2rem;
+
+    & a img {
+        width: 100%;
+        height: 100%;
+    }
+}
