@@ -67,3 +67,7 @@
         }
     }
 }
+
+.line-text {
+    text-decoration: line-through;
+}

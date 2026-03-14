@@ -21,7 +21,7 @@ form.addEventListener("submit", (e) => {
 function addItem(){
     const item = input.value
 
-    const li = document.createElement("li")
+    const li = document.createElement("li") // pega a li
 
     li.classList.add("flex")
 
@@ -34,7 +34,7 @@ function addItem(){
                 </span>
             </label>
 
-            <p>${item}</p>
+            <p class="" id="product">${item}</p>
         </div>
 
         <img class="trash" src="assets/trash.svg" alt="Remover item">
